@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_2b69f9e999ee8bdcaac1746956be2650 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_2b69f9e999ee8bdcaac1746956be2650" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_2b69f9e999ee8bdcaac1746956be2650 = L.map(
+                "map_2b69f9e999ee8bdcaac1746956be2650",
+                {
+                    center: [-23.5265, -46.7085],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 15,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_9d9244d9eb8bc6bf7dcf2e7b9a7783a0 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_2b69f9e999ee8bdcaac1746956be2650);
+        
+    
+            var marker_a52350cfd19c1900905431850e255dc2 = L.marker(
+                [-23.5254, -46.7037],
+                {}
+            ).addTo(map_2b69f9e999ee8bdcaac1746956be2650);
+        
+    
+            var icon_f8097afbe9306e693ef386e51720bf95 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "darkred", "prefix": "glyphicon"}
+            );
+            marker_a52350cfd19c1900905431850e255dc2.setIcon(icon_f8097afbe9306e693ef386e51720bf95);
+        
+    
+        var popup_93e009039b5cb44086ef198615aba810 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_fd0ef12e33e03ac1f2de52df838933f7 = $(`<div id="html_fd0ef12e33e03ac1f2de52df838933f7" style="width: 100.0%; height: 100.0%;">Estação e Terminal da Lapa (CPTM)</div>`)[0];
+            popup_93e009039b5cb44086ef198615aba810.setContent(html_fd0ef12e33e03ac1f2de52df838933f7);
+        
+
+        marker_a52350cfd19c1900905431850e255dc2.bindPopup(popup_93e009039b5cb44086ef198615aba810)
+        ;
+
+        
+    
+    
+            marker_a52350cfd19c1900905431850e255dc2.bindTooltip(
+                `<div>
+                     Estação e Terminal da Lapa (CPTM)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_1b1d6a690b4dd7fdb7ca6fecb48ecf16 = L.marker(
+                [-23.5239, -46.7075],
+                {}
+            ).addTo(map_2b69f9e999ee8bdcaac1746956be2650);
+        
+    
+            var icon_7b8a688c8b0c8225190e0a15247ded9c = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "darkred", "prefix": "glyphicon"}
+            );
+            marker_1b1d6a690b4dd7fdb7ca6fecb48ecf16.setIcon(icon_7b8a688c8b0c8225190e0a15247ded9c);
+        
+    
+        var popup_304611b12f100e75c94d4e7ca61c13b3 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_32e46934b6f457c251c553d51925b3c5 = $(`<div id="html_32e46934b6f457c251c553d51925b3c5" style="width: 100.0%; height: 100.0%;">Mercado Municipal da Lapa</div>`)[0];
+            popup_304611b12f100e75c94d4e7ca61c13b3.setContent(html_32e46934b6f457c251c553d51925b3c5);
+        
+
+        marker_1b1d6a690b4dd7fdb7ca6fecb48ecf16.bindPopup(popup_304611b12f100e75c94d4e7ca61c13b3)
+        ;
+
+        
+    
+    
+            marker_1b1d6a690b4dd7fdb7ca6fecb48ecf16.bindTooltip(
+                `<div>
+                     Mercado Municipal da Lapa
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_f19f2c5694ad52eb44cc89bc96bcb380 = L.marker(
+                [-23.527, -46.707],
+                {}
+            ).addTo(map_2b69f9e999ee8bdcaac1746956be2650);
+        
+    
+            var icon_a7578a6269ffe218558500ed3e1ad9bb = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "darkred", "prefix": "glyphicon"}
+            );
+            marker_f19f2c5694ad52eb44cc89bc96bcb380.setIcon(icon_a7578a6269ffe218558500ed3e1ad9bb);
+        
+    
+        var popup_b3842602d98d70fb2feb3de59c570425 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_c46fe3f2e73d28569e70535e4c998dd2 = $(`<div id="html_c46fe3f2e73d28569e70535e4c998dd2" style="width: 100.0%; height: 100.0%;">Igreja Nossa Senhora da Lapa</div>`)[0];
+            popup_b3842602d98d70fb2feb3de59c570425.setContent(html_c46fe3f2e73d28569e70535e4c998dd2);
+        
+
+        marker_f19f2c5694ad52eb44cc89bc96bcb380.bindPopup(popup_b3842602d98d70fb2feb3de59c570425)
+        ;
+
+        
+    
+    
+            marker_f19f2c5694ad52eb44cc89bc96bcb380.bindTooltip(
+                `<div>
+                     Igreja Nossa Senhora da Lapa
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_134d836d233c84ad40e39921b0de4c0a = L.marker(
+                [-23.5251, -46.711],
+                {}
+            ).addTo(map_2b69f9e999ee8bdcaac1746956be2650);
+        
+    
+            var icon_a02b8c9bdba82bd286df538023a1e40b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "darkred", "prefix": "glyphicon"}
+            );
+            marker_134d836d233c84ad40e39921b0de4c0a.setIcon(icon_a02b8c9bdba82bd286df538023a1e40b);
+        
+    
+        var popup_33a393dafa9eba959c52aceb71b34f82 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_be95e22f0f2d218121af1ff901b6416b = $(`<div id="html_be95e22f0f2d218121af1ff901b6416b" style="width: 100.0%; height: 100.0%;">Estação Ciência (USP)</div>`)[0];
+            popup_33a393dafa9eba959c52aceb71b34f82.setContent(html_be95e22f0f2d218121af1ff901b6416b);
+        
+
+        marker_134d836d233c84ad40e39921b0de4c0a.bindPopup(popup_33a393dafa9eba959c52aceb71b34f82)
+        ;
+
+        
+    
+    
+            marker_134d836d233c84ad40e39921b0de4c0a.bindTooltip(
+                `<div>
+                     Estação Ciência (USP)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_16fb5509f229da6ecf7c4e356e623cde = L.marker(
+                [-23.5257, -46.7084],
+                {}
+            ).addTo(map_2b69f9e999ee8bdcaac1746956be2650);
+        
+    
+            var icon_0e4736c81879cd35412df278de3fb3f5 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "darkred", "prefix": "glyphicon"}
+            );
+            marker_16fb5509f229da6ecf7c4e356e623cde.setIcon(icon_0e4736c81879cd35412df278de3fb3f5);
+        
+    
+        var popup_c0c7fc9d8927f39e1edd25555c4ea69f = L.popup({"maxWidth": "100%"});
+
+        
+            var html_027e55284d2c54b08101e77cffacaa5f = $(`<div id="html_027e55284d2c54b08101e77cffacaa5f" style="width: 100.0%; height: 100.0%;">Centro Cultural Tendal da Lapa</div>`)[0];
+            popup_c0c7fc9d8927f39e1edd25555c4ea69f.setContent(html_027e55284d2c54b08101e77cffacaa5f);
+        
+
+        marker_16fb5509f229da6ecf7c4e356e623cde.bindPopup(popup_c0c7fc9d8927f39e1edd25555c4ea69f)
+        ;
+
+        
+    
+    
+            marker_16fb5509f229da6ecf7c4e356e623cde.bindTooltip(
+                `<div>
+                     Centro Cultural Tendal da Lapa
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_02c63095c7c5c2ad12e091348e040dc3 = L.marker(
+                [-23.528, -46.7105],
+                {}
+            ).addTo(map_2b69f9e999ee8bdcaac1746956be2650);
+        
+    
+            var icon_2fe3062fb9748265001bada9094464e3 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "darkred", "prefix": "glyphicon"}
+            );
+            marker_02c63095c7c5c2ad12e091348e040dc3.setIcon(icon_2fe3062fb9748265001bada9094464e3);
+        
+    
+        var popup_74d5266aa99d860fcd690958de7e8a73 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_b25097a990a4883682013982b0db250f = $(`<div id="html_b25097a990a4883682013982b0db250f" style="width: 100.0%; height: 100.0%;">Poupatempo Lapa</div>`)[0];
+            popup_74d5266aa99d860fcd690958de7e8a73.setContent(html_b25097a990a4883682013982b0db250f);
+        
+
+        marker_02c63095c7c5c2ad12e091348e040dc3.bindPopup(popup_74d5266aa99d860fcd690958de7e8a73)
+        ;
+
+        
+    
+    
+            marker_02c63095c7c5c2ad12e091348e040dc3.bindTooltip(
+                `<div>
+                     Poupatempo Lapa
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_3cbda1addc6a64b16f0e4a4139cee148 = L.marker(
+                [-23.5285, -46.713],
+                {}
+            ).addTo(map_2b69f9e999ee8bdcaac1746956be2650);
+        
+    
+            var icon_97051d357227a4e6c4625a19f1cfa0a6 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "darkred", "prefix": "glyphicon"}
+            );
+            marker_3cbda1addc6a64b16f0e4a4139cee148.setIcon(icon_97051d357227a4e6c4625a19f1cfa0a6);
+        
+    
+        var popup_a5263dbcc89e458d780f46b284baf780 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_ecab72eea9fb763b7a870b7f06c15e38 = $(`<div id="html_ecab72eea9fb763b7a870b7f06c15e38" style="width: 100.0%; height: 100.0%;">Casa Melhoramentos</div>`)[0];
+            popup_a5263dbcc89e458d780f46b284baf780.setContent(html_ecab72eea9fb763b7a870b7f06c15e38);
+        
+
+        marker_3cbda1addc6a64b16f0e4a4139cee148.bindPopup(popup_a5263dbcc89e458d780f46b284baf780)
+        ;
+
+        
+    
+    
+            marker_3cbda1addc6a64b16f0e4a4139cee148.bindTooltip(
+                `<div>
+                     Casa Melhoramentos
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var poly_line_0c1af7c4382a928299e1ed46c5456252 = L.polyline(
+                [[-23.5254, -46.7037], [-23.5239, -46.7075], [-23.527, -46.707], [-23.5251, -46.711], [-23.5257, -46.7084], [-23.528, -46.7105], [-23.5285, -46.713]],
+                {"bubblingMouseEvents": true, "color": "#5C4033", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#5C4033", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_2b69f9e999ee8bdcaac1746956be2650);
+        
+</script>
+</html>
